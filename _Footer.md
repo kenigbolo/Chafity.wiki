@@ -1,1 +1,1 @@
-Chaifty.com
+Chafity.com
