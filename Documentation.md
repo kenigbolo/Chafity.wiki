@@ -83,4 +83,46 @@ The purpose of the non-functional requirements (also referred to as Quality of S
 | NFR 12|Portability|The platform should be machine independent (i.e. the system and/or its components should be easily transferable from one environment to another.)|
 | NFR 13|Access to simultaneous Users|The platform should respond to at least 1000 users simultaneously at any given time.|
 | NFR 14|Availability|The platform should be available to each and every user, having a computer system with internet connection and web browser, from any part of the world. Medium availability (99.9%)|
-| NFR 15|Accessibility|Information on the web portal should be clear and precise (i.e. text font size should be at least 12 and instructions written for how to navigate the page). All information in the platform should be provided in English and Estonian.|
+| NFR 15|Accessibility|Information on the web portal should be clear and precise (i.e. text font size should be at least 12 and instructions written for how to navigate the page). All information in the platform should be provided in English and Estonian.|    
+
+## Team Communication  
+* Internal communication: Our major communication platforms will be through [Slack](chafity.slack.com) and our mobile phones.  
+* External communication: All communication involving our client will be done via Skype and emails.  
+
+## Project Plan  
+
+### Roles in the project  
+
+|FullName|Nickname|Roles|Designation|
+|---|---|---|---|
+|Kenigbolo Meya Stephen|Ruby Miner|Scrum/Back-end Master|Back-end/DevOps|
+|Mutunda Fortunat|Batman|Team Leader|Front-end/Back-end|
+|Kanarbik Kevin|AngularBS|Frontend Master|Front-end/Documentation|
+|Kristjan Põllusaar|Ruby Hood|Devops Master|Front-end/DevOps|  
+
+### Designation Descriptions 
+* Team leader - ensures that the project meets the clients specification, he manages communication with the mentor and client
+* SCRUM master - assigns development tasks to team members, plans the tasks for each sprint. Ensures that the tasks are completed within deadlines.
+* DevOps master - ensures that there are no complications with deployment, ensures that the deployed platform is always accessible.
+* Front-end master - ensures that the user experience is top-notch and that the development is done according to the mockups.  
+
+### Work process
+* We will use the Agile software development methodology called SCRUM
+* For interaction with the customer regarding our solution to the task we will be using the mock-ups that can be found on [here](https://projects.invisionapp.com/share/DW88TFP98#/screens/180448294).
+* We will have 2-weeks sprints. At the end of each sprint we will do a demo with our client to show our progress in the past sprint and get his feedback on it before planning the next sprint. This way we can be able to take the client's input and make adjustments when necessary.
+
+### Development methodology: 
+* Test Driven Development - Strict adherence to TDD in creating this platform. We believe this is the best technique to eliminate bugs (that might occur in production) early during the development phase.
+* Code Review: The idea will be that before any branch is merged in a pull request is created and the pull request has to be reviewed by everyone before it can be merged into development. If there are comments about the pull request then those comments will have to be addressed and marked as solved before the said branch can be merged.
+* Code Coverage: We will be using the **codecov** service for our platform. This will enable us know the extent to which our unit tests cover or code base.
+* Validation: DevOps team will be in charge of validating all functions when pushed to live i.e. they will serve as QA team also.
+* Continuous Integration: We will be using **TravisCI** and **CircleCI** as our major CI platforms. The badges displaying build status can be found in the Readme section of our repository root folder.   
+* Branch Merging and Pull request: The SCRUM master will restrict access to the master branch. Master branch will only be updated from the development branch by the scrum master. The master branch will be deployed live (production) and development branch will be our staging (test) environment. 
+### Scope  
+All planned tasks, task estimations, task descriptions and task priority can be found on our Project Management System/Issue Tracker [here](https://trello.com/b/IkdjgKNV/chafity).
+
+### Collaboration infrastructure
+* Version Control System: We will be using [GitHub](https://github.com/kenigbolo/Chafity) as our VCS. 
+* Wiki: We will make use of GitHub’s [Wiki](https://github.com/kenigbolo/Chafity/wiki) as our default Wiki and documentation page.
+* Project Management: We will use [Trello](https://trello.com/b/IkdjgKNV/chafity) primarily as our project management platform.
+* Issue Tracker: We will use [Trello](https://trello.com/b/IkdjgKNV/chafity) for the time being and later on switch to [Jira]()
