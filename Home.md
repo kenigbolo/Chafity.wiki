@@ -1,1 +1,65 @@
-Welcome to the Chafity wiki!
+# CHAFITY
+
+## Introduction
+Chafity is a charity media platform meant for networking and connecting people in order to make business as well as donate to charity. Users of this platform will define the amount that needs to be donated to their chosen charity fund when another user wishes to connect with them. Once the contact request is sent, the donation will be deducted from one’s credit card however the donation is only transferred to the charity’s bank account only when the request is accepted and contact has been made and confirmed.
+
+## Who are we building the system for?
+* For Influencers - By Influencers we are referring to philanthropist and public figures.
+* For charities - This refers to any registered charity that meets certain criteria's to be determined by the Chafity team.
+* For Entrepreneurs/Business Minded Individuals - The general public interested in networking with philanthropists and public/business figures.
+
+## Functional requirements
+Message to Influencers
+**ID:** UC1
+**Actor:** User
+**Precondition:** 
+    	1-The user must have been registered on the platform.
+**Post conditions:** 
+1. The influencer gets the message of the request 
+2. The influencer can either accept or deny the request
+3. If the request is accepted then the money is reserved for the influencers selected charity.
+4. The user gets a notification of acceptance or rejection 
+**Primary scenario:**
+    	1. User registers on Chafity.
+   	2. User searches for an influencer.
+	3. User sends a message request to his prefered influencer.
+	4. User pays with his credit card.
+	5. Influencer gets a message request.
+	6. Influencer accepts or rejects the message request.
+	7. The user gets a notification of acceptance or rejection 
+
+Donate to charities
+**ID:** UC2
+**Actor:** User
+**Precondition:** 
+    	1-The user must have legitimate credit card information
+**Post conditions:** 
+1. After the influencer has accepted the request then the money is transferred to the charity.
+**Primary scenario:**
+    	1. Influencer accepts message request.
+	2. The money is transferred to the charity’s bank account
+
+Searching for Influencers
+**ID:** UC3
+**Actor:** User
+**Precondition:** 
+    	1-The user must have been registered on the platform.
+**Post conditions:** 
+1. The user gets a response for his search query
+**Primary scenario:**
+    	1. User searches for his preferred influenced
+	2. User gets a response back from Chafity displaying the response on his query.
+
+Synchronizing with LinkedIn
+**ID:** UC4
+**Actor:** User
+**Precondition:** 
+    	1-The user must have a LinkedIn account.
+**Post conditions:** 
+1. An account is created for the user using his/her LinkedIn details.
+2. The user will be able to login with LinkedIn 
+**Primary scenario:**
+    	1. User registers with LinkedIn.
+   	2. Chafity gets the user’s details through LinkedIn
+	3. Chafity creates an account for the user using his/her LinkedIn details.
+
