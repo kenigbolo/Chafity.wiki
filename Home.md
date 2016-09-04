@@ -10,9 +10,12 @@ Chafity is a charity media platform meant for networking and connecting people i
 
 ## Functional requirements
 Message to Influencers
-**ID:** UC1
-**Actor:** User
-**Precondition:** 
+**ID:** UC1  
+
+**Actor:** User  
+
+**Precondition:**   
+
     	1-The user must have been registered on the platform.
 **Post conditions:** 
 1. The influencer gets the message of the request 
