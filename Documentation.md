@@ -64,20 +64,23 @@ Chafity is a charity media platform meant for networking and connecting people i
    	2. Chafity gets the user’s details through LinkedIn  
 	3. Chafity creates an account for the user using his/her LinkedIn details.  
 
+## Non-Functional Requirements
+The purpose of the non-functional requirements (also referred to as Quality of Service by the International Institute of Business Analysts, Business Analysis body of Knowledge) is to track the necessary information required to define business, technical and non-functional requirements.  
 
 | ID  	| REQUIREMENT CLASSIFICATION  	|  DESCRIPTION 	|
 |:---	|:---	|:---	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
+| NFR 1	|Security|The platform should ensure that data is protected from unauthorised access.|
+| NFR 2	|Integrity|Stored data should be accurate and consistent|
+| NFR 3	|   	|   	|
+| NFR 4	|   	|   	|
+| NFR 5	|   	|   	|
+| NFR 6	|   	|   	|
+| NFR 7	|   	|   	|
+| NFR 8	|   	|   	|
+| NFR 9	|   	|   	|
+| NFR 10|   	|   	|
+| NFR 11|   	|   	|
+| NFR 12|   	|   	|
+| NFR 13|   	|   	|
+| NFR 14|   	|   	|
+| NFR 15|   	|   	|
