@@ -71,11 +71,11 @@ The purpose of the non-functional requirements (also referred to as Quality of S
 |:---	|:---	|:---	|
 | NFR 1	|Security|The platform should ensure that data is protected from unauthorised access.|
 | NFR 2	|Integrity|Stored data should be accurate and consistent|
-| NFR 3	|   	|   	|
-| NFR 4	|   	|   	|
-| NFR 5	|   	|   	|
-| NFR 6	|   	|   	|
-| NFR 7	|   	|   	|
+| NFR 3	|Efficiency|The software should be able to store user data and execute user actions accordingly.|
+| NFR 4	|Correctness|All components of the platform should be free from faults 	|
+| NFR 5	|Reliability|The platform should be able to perform its required functions (e.g. user login, charity login, charity registration, user registration etc.)|
+| NFR 6	|Maintainability|There should be a possibility to change the platform to deal with new technology or to fix defects depending on condition (i.e. conditions such as unforeseen compatibility complexities).|
+| NFR 7	|Performance|The platform response time should be not more than 2 second on a 2 MBPS bandwidth network connection in normal times. But in case of peak hours when there is more traffic, it should respond within 3-4 seconds	|
 | NFR 8	|   	|   	|
 | NFR 9	|   	|   	|
 | NFR 10|   	|   	|
