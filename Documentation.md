@@ -64,3 +64,20 @@ Chafity is a charity media platform meant for networking and connecting people i
    	2. Chafity gets the user’s details through LinkedIn  
 	3. Chafity creates an account for the user using his/her LinkedIn details.  
 
+
+|   	|   	|   	|
+|---	|---	|---	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
+|   	|   	|   	|
