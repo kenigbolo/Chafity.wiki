@@ -9,16 +9,15 @@ Chafity is a charity media platform meant for networking and connecting people i
 * For Entrepreneurs/Business Minded Individuals - The general public interested in networking with philanthropists and public/business figures.
 
 ## Functional requirements
-Message to Influencers
+Message to Influencers  
+
 **ID:** UC1  
-
 **Actor:** User  
-
 **Precondition:**   
+1. The user must have been registered on the platform  
 
-    	1-The user must have been registered on the platform.
-**Post conditions:** 
-1. The influencer gets the message of the request 
+**Post conditions:**   
+1. The influencer gets the message of the request   
 2. The influencer can either accept or deny the request
 3. If the request is accepted then the money is reserved for the influencers selected charity.
 4. The user gets a notification of acceptance or rejection 
