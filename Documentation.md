@@ -126,4 +126,4 @@ All planned tasks, task estimations, task descriptions and task priority can be 
 * **Version Control System:** We will be using [GitHub](https://github.com/kenigbolo/Chafity) as our VCS. 
 * **Wiki:** We will make use of GitHub’s [Wiki](https://github.com/kenigbolo/Chafity/wiki) as our default Wiki and documentation page.
 * **Project Management:** We will use [Trello](https://trello.com/b/IkdjgKNV/chafity) primarily as our project management platform.
-* **Issue Tracker:** We will use [Trello](https://trello.com/b/IkdjgKNV/chafity) for the time being and later on switch to [Jira]()
+* **Issue Tracker:** We will use [Trello](https://trello.com/b/IkdjgKNV/chafity) for the time being and later on switch to [Jira](https://chafity.atlassian.net)
