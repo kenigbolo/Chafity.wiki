@@ -1,4 +1,4 @@
-##### Message to Influencers  
+### Message to Influencers  
 **ID:** UC1  
 **Actor:** User  
 **Precondition:**   
@@ -17,7 +17,7 @@
 	6. Influencer accepts or rejects the message request.  
 	7. The user gets a notification of acceptance or rejection   
 
-##### Donate to charities  
+### Donate to charities  
 **ID:** UC2  
 **Actor:** User  
 **Precondition:**   
@@ -28,7 +28,7 @@
     	1. Influencer accepts message request.  
 	2. The money is transferred to the charity’s bank account  
 
-##### Searching for Influencers  
+### Searching for Influencers  
 **ID:** UC3  
 **Actor:** User  
 **Precondition:**   
@@ -39,7 +39,7 @@
     	1. User searches for his preferred influenced  
 	2. User gets a response back from Chafity displaying the response on his query.  
 
-##### Synchronizing with LinkedIn  
+### Synchronizing with LinkedIn  
 **ID:** UC4  
 **Actor:** User  
 **Precondition:**   
