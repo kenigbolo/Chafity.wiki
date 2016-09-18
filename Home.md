@@ -6,3 +6,10 @@ Welcome to the Chafity wiki!
 * [2nd Iteration]() `Deadline 10th October`  
 * [3rd Iteration]() `Deadline 7th September`
 * [4th Iteration]() `Deadline 5th December`
+
+## Other Deadlines  
+
+* Intermediate Demo Day `Deadline 19th October`  
+* Select Project for peer review `12th November`
+* Peer reviews due `Deadline 21st November`
+* Final Demo Day `Deadline 14th December`
