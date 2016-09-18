@@ -1,0 +1,1 @@
+* **Project Management:** We will use [Trello](https://trello.com/b/IkdjgKNV/chafity) primarily as our project management platform.
