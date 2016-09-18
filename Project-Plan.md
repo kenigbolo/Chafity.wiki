@@ -34,4 +34,14 @@ Responsibilities include (but are not limited to):
 * Building reusable code and libraries for future use
 * Optimization of the application for maximum speed and scalability
 * Implementation of security and data protection
-* Design and implementation of data storage solutions
+* Design and implementation of data storage solutions  
+
+### DevOps:
+The Devops engineer is primarily responsible for the automation and deployment of the web platform. The person(s) ensures that behavior exhibited in staging is replicated in the live environment.  
+ 
+Responsibilities include (but are not limited to):
+* Use a wide variety of open source technologies and tools
+* Incremental code testing and deployment
+* Data management
+* Platform maintenance
+* Collaboration with the team
