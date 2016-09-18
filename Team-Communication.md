@@ -1,0 +1,2 @@
+* Internal communication: Our major communication platforms will be through [Slack](chafity.slack.com) and our mobile phones.  
+* External communication: All communication involving our client will be done via Skype and emails.  
