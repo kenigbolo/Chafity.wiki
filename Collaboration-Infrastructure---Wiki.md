@@ -1,0 +1,1 @@
+* **Wiki:** We will make use of GitHub’s [Wiki](https://github.com/kenigbolo/Chafity/wiki) as our default Wiki and documentation page.
