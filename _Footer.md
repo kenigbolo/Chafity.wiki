@@ -1,1 +1,1 @@
-www.chafity.com
+www.chafity.herokuapp.com
