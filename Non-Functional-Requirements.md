@@ -21,6 +21,7 @@ The purpose of the non-functional requirements (also referred to as Quality of S
 ## Technologies used  
 * Ruby version 2.2.1 and above  
 * Rails 5.0.0  
-* Database  
+* Heroku
+#### Database  
 1. SQLite in development environment  
 2. PostgreSQL 9.5.4 in production environment
