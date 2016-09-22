@@ -17,3 +17,10 @@ The purpose of the non-functional requirements (also referred to as Quality of S
 | NFR 13|Access to simultaneous Users|The platform should respond to at least 1000 users simultaneously at any given time.|
 | NFR 14|Availability|The platform should be available to each and every user, having a computer system with internet connection and web browser, from any part of the world. Medium availability (99.9%)|
 | NFR 15|Accessibility|Information on the web portal should be clear and precise (i.e. text font size should be at least 12 and instructions written for how to navigate the page). All information in the platform should be provided in English and Estonian.|    
+
+## Technologies used  
+* Ruby version 2.2.1 and above  
+* Rails 5.0.0  
+* Database  
+1. SQLite in development environment  
+2. PostgreSQL 9.5.4 in production environment
