@@ -1,3 +1,34 @@
+Skip to content
+This repository
+Search
+Pull requests
+Issues
+Gist
+ @P6llusaar
+ Unwatch 5
+  Star 0
+  Fork 0 kenigbolo/Chafity
+ Code  Issues 9  Pull requests 0  Projects 1  Wiki  Pulse  Graphs
+ Delete Page Page History New Page
+Editing Documentation
+ 
+Documentation
+Write  Preview
+h1 h2 h3      B i        Edit mode:  
+Block Elements
+Span Elements
+Miscellaneous
+Paragraphs & Breaks
+Headers
+Blockquotes
+Lists
+Code Blocks
+Horizontal Rules
+To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
+
+If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
+
+
 # CHAFITY
 
 ## Introduction
@@ -20,59 +51,97 @@ The system that we are building is meant for 3 main account types:
 
 ## Functional requirements
 
-##### Message to Influencers  
+##### Call Influencers
 **ID:** UC1  
 **Actor:** User  
-**Precondition:**   
-    1. The user must have been registered on the platform  
-**Post conditions:**   
-1. The influencer gets the message of the request   
+**Precondition:**  
+1-The user must have been registered on the platform  
+
+**Post conditions:**
+  
+1. The influencer gets the message of the request  
 2. The influencer can either accept or deny the request  
 3. If the request is accepted then the money is reserved for the Influencers selected charity.  
-4. The user gets a notification of acceptance or rejection   
+4. The user gets a notification of acceptance or rejection  
+
 **Primary scenario:**  
-    	1. User registers on Chafity.  
-   	2. User searches for an influencer.  
-	3. User sends a message request to his prefered influencer.  
-	4. User pays with his credit card.  
-	5. Influencer gets a message request.  
-	6. Influencer accepts or rejects the message request.  
-	7. The user gets a notification of acceptance or rejection   
+
+1. User registers on Chafity.  
+2. User searches for an influencer.  
+3. User sends a call request to his/her prefered influencer.  
+4. User pays with his credit card.  
+5. Influencer gets a call request.  
+6. Influencer accepts the request schedules a call.  
+7. User accepts the scheduled time.  
+8. Influencer gets notified of users acceptance.  
+
+**Extension:**  
+4  
+
+1. Payment fails.  
+2. User is nottified of it and is asked to try again.  
+
+6  
+
+1. Influencer rejects the request.  
+2. User is refunded his payment.  
+3. User is notified of rejection.  
+
+7  
+
+1. User rejects scheduled time  
+2. Influencer is notified of user's rejection  
+3. return to step 6  
 
 ##### Donate to charities  
 **ID:** UC2  
 **Actor:** User  
-**Precondition:**   
-    	1-The user must have legitimate credit card information  
-**Post conditions:**   
+**Precondition:**  
+1-The user must have legitimate credit card information  
+**Post conditions:**  
 1. After the influencer has accepted the request then the money is transferred to the charity.  
+
 **Primary scenario:**  
-    	1. Influencer accepts message request.  
-	2. The money is transferred to the charity’s bank account  
+
+1. Influencer accepts message request.  
+2. The money is transferred to the charity’s bank account.  
+
 
 ##### Searching for Influencers  
 **ID:** UC3  
 **Actor:** User  
-**Precondition:**   
-    	1-The user must have been registered on the platform.  
-**Post conditions:**   
+**Precondition:**  
+1.The user must have been registered on the platform.  
+**Post conditions:**  
+
 1. The user gets a response for his search query  
+
 **Primary scenario:**  
-    	1. User searches for his preferred influenced  
-	2. User gets a response back from Chafity displaying the response on his query.  
+
+1. User searches for his preferred influenced  
+2. User gets a response back from Chafity displaying the response on his query.  
+
+**Extensions**  
+2  
+
+1. No match is found  
+2. Message notifying about not finding match and suggesting to check the spelling will be displayed  
 
 ##### Synchronizing with LinkedIn  
 **ID:** UC4  
 **Actor:** User  
-**Precondition:**   
-    	1-The user must have a LinkedIn account.  
-**Post conditions:**   
+**Precondition:**  
+1-The user must have a LinkedIn account.  
+**Post conditions:**  
+
 1. An account is created for the user using his/her LinkedIn details.  
-2. The user will be able to login with LinkedIn   
+2. The user will be able to login with LinkedIn  
+
 **Primary scenario:**  
-    	1. User registers with LinkedIn.  
-   	2. Chafity gets the user’s details through LinkedIn  
-	3. Chafity creates an account for the user using his/her LinkedIn details.  
+
+1. User registers with LinkedIn.  
+2. Chafity gets the user’s details through LinkedIn.  
+3. Chafity creates an account for the user using his/her LinkedIn details.  
 
 ## Non-Functional Requirements
 The purpose of the non-functional requirements (also referred to as Quality of Service by the International Institute of Business Analysts, Business Analysis body of Knowledge) is to track the necessary information required to define business, technical and non-functional requirements.  
@@ -137,3 +206,9 @@ All planned tasks, task estimations, task descriptions and task priority can be 
 * **Wiki:** We will make use of GitHub’s [Wiki](https://github.com/kenigbolo/Chafity/wiki) as our default Wiki and documentation page.
 * **Project Management:** We will use [Trello](https://trello.com/b/IkdjgKNV/chafity) primarily as our project management platform.
 * **Issue Tracker:** We will use [Trello](https://trello.com/b/IkdjgKNV/chafity) for the time being and later on switch to [Jira](https://chafity.atlassian.net)
+Edit Message
+
+Write a small message here explaining this change. (Optional)
+Save Page
+Contact GitHub API Training Shop Blog About
+© 2016 GitHub, Inc. Terms Privacy Security Status Help
