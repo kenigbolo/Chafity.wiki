@@ -17,6 +17,17 @@
 * See all messages that is sent within the website
 * Verify and confirm charities
 
+**8. The user has to be able to set the amount the caller has to pay for the call.** 
+
+**9. The user has to be able to choose charity organisation the money will be donated to.**
+
+**10. The user has to be able to send other users requests to schedule call.**
+
+**11. The user has to be able to respond to call requests with proposed call time.**
+
+**12. The user has to be able to accept or reject scheduled call time.**
+
+
 
 ## Use Cases
 
