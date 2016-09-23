@@ -1,9 +1,16 @@
 ## Functional Requirements
-### 1. The website offers the option to sign up through the default registration or by making a LinkedIn account.
-### 2. The website allows users with a LinkedIn account to login.
-### 3. The website allows users to search for other users through the search tool. Users can be searched by name or company.
-### 4. The website allows users to message other users if the messenger pays money if needed.
-### 5. The website displays sent messages to the user who recieves them and the reciever either responds or does not.
+** 1. The website offers the option to sign up through the default registration or by making a LinkedIn account.**
+** 2. The website allows users with a LinkedIn account to login.**
+** 3. The website allows users to search for other users through the search tool. Users can be searched by name or company.**
+** 4. The website allows users to message other users if the messenger pays money if needed.**
+** 5. The website displays sent messages to the user who recieves them and the reciever either responds or does not.**
+** The website allows passive charity account to be created, which do not send or recieve messages, the charities collect donations that are made when users communicate with eachother.
+** 6. The website has a default administrative account that is controlled by the webmaster and allows the admin to
+* Remove other users from the site
+* Tag users as influencers aka verify identities.
+* See all messages that is sent within the website
+* Verify and confirm charities
+
 
 ## Use Cases
 
