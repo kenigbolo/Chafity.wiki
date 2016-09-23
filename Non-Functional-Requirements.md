@@ -9,7 +9,7 @@ The purpose of the non-functional requirements (also referred to as Quality of S
 | NFR 5	|Reliability|The platform should be able to perform its required functions (e.g. user login, charity login, charity registration, user registration etc.)|
 | NFR 6	|Maintainability|There should be a possibility to change the platform to deal with new technology or to fix defects depending on condition (i.e. conditions such as unforeseen compatibility complexities).|
 | NFR 7	|Performance|The platform response time should be not more than 2 second on a 2 MBPS bandwidth network connection in normal times. But in case of peak hours when there is more traffic, it should respond within 3-4 seconds	|
-| NFR 8	|Compatibility|The platform should be compatible with the following; Google Chrome, Mozilla Firefox, Internet Explorer, Opera, Microsoft Edge, Safari|
+| NFR 8	|Compatibility|The platform should be compatible with the following; Google Chrome 31.0 and above, Mozilla Firefox 30 and above, Internet Explorer 10 and above, Opera 2013 and above, Microsoft Edge 21 and above, Safari 9.13 and above|
 | NFR 9	|Dependability|The platform should be able to deliver service that justifiably can be trusted all users|
 | NFR 10|Scalability|The platform should be able to increase total throughput under an increased load when resources (e.g. addition hardware) are added to the platform|
 | NFR 11|Usability|A user should be able to learn to operate, prepare inputs for and read outputs from the system and its components with ease.|
