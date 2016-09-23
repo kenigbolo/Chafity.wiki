@@ -1,3 +1,12 @@
+## Functional Requirements
+### 1. The website offers the option to sign up through the default registration or by making a LinkedIn account.
+### 2. The website allows users with a LinkedIn account to login.
+### 3. The website allows users to search for other users through the search tool. Users can be searched by name or company.
+### 4. The website allows users to message other users if the messenger pays money if needed.
+### 5. The website displays sent messages to the user who recieves them and the reciever either responds or does not.
+
+## Use Cases
+
 ### Message to Influencers  
 **ID:** UC1  
 **Actor:** User  
