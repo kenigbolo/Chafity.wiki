@@ -158,7 +158,7 @@ The purpose of the non-functional requirements (also referred to as Quality of S
 | NFR 8	|Compatibility|The platform should be compatible with the following; Google Chrome, Mozilla Firefox, Internet Explorer, Opera, Microsoft Edge, Safari|
 | NFR 9	|Dependability|The platform should be able to deliver service that justifiably can be trusted all users|
 | NFR 10|Scalability|The platform should be able to increase total throughput under an increased load when resources (e.g. addition hardware) are added to the platform|
-| NFR 11|Usability|A user should be able to learn to operate, prepare inputs for and read outputs from the system and its components with ease.|
+| NFR 11|Usability|Average user should be able to use main functionality with less than 10 minutes of learning.|
 | NFR 12|Portability|The platform should be machine independent (i.e. the system and/or its components should be easily transferable from one environment to another.)|
 | NFR 13|Access to simultaneous Users|The platform should respond to at least 1000 users simultaneously at any given time.|
 | NFR 14|Availability|The platform should be available to each and every user, having a computer system with internet connection and web browser, from any part of the world. Medium availability (99.9%)|
