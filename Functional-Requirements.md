@@ -3,7 +3,15 @@
 
 **2. The website allows users with a LinkedIn account to login.**
 
-**3. The website allows users to search for other users through the search tool. Users can be searched by name or company.**
+**3. The website allows users to search for other users through the search tool. Users can be searched by name or company and search can be filtered by influencer's:**
+* Location
+* Spoken languages
+* Industry
+* Interests
+* Charity used
+* Company size(not sure what it exactly means)
+* Years of experience
+
 
 **4. The website allows users to message other users if the messenger pays money if needed.**
 
