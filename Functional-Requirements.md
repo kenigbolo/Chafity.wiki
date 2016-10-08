@@ -13,7 +13,7 @@
 * Years of experience
 
 
-**4. The website allows users to message other users if the messenger pays money if needed.**
+**4. The website allows users to call other users if the messenger pays money if needed.**
 
 **5. The website displays sent messages to the user who recieves them and the reciever either responds or does not.**
 
@@ -25,15 +25,23 @@
 * See all messages that is sent within the website
 * Verify and confirm charities
 
-**8. The user has to be able to set the amount the caller has to pay for the call.** 
+**8. User has to be able to set the amount the caller has to pay for the call.** 
 
-**9. The user has to be able to choose charity organisation the money will be donated to.**
+**9. User has to be able to see most popular charity organizations.**
 
-**10. The user has to be able to send other users requests to schedule call.**
+**10. User has to be able to search charity organization if desired organization is not amongst most popular ones.**
 
-**11. The user has to be able to respond to call requests with proposed call time.**
+**11. User has to be able to choose charity organisation the money will be donated to.**
 
-**12. The user has to be able to accept or reject scheduled call time.**
+**12. User has to be able to send other users requests to schedule call.**
+
+**13. User has to be able to respond to call requests with proposed call time.**
+
+**14. User has to be able to accept or reject scheduled call time.**
+
+**15. User must be able to change their prefferences (edit user profile).**
+
+**16. User has to be able to leave his/her phone number for portal.**
 
 
 
