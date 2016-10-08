@@ -49,7 +49,7 @@ The system that we are building is meant for 3 main account types:
 * For Charities - This refers to any registered charity that meets certain criteria's to be determined by the Chafity team.
 * For Entrepreneurs/Business Minded Individuals aka Customers - The general public interested in networking with philanthropists and public/business figures.
 
-## Usecases
+## Use Cases
 
 #### Call Influencers
 **ID:** UC1  
