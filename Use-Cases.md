@@ -24,23 +24,37 @@
 7. User accepts the scheduled time.  
 8. Influencer gets notified of users acceptance.  
 
-**Extension:**  
+**Other scenarios:**  
 4  
-
-1. Payment fails.  
-2. User is nottified of it and is asked to try again.  
+1. User registers on Chafity.  
+2. User searches for an influencer.  
+3. User sends a call request to his/her prefered influencer.  
+4. User tries paying with his credit card
+5. Payment fails.  
+6. User is notified of it and is asked to try again.  
 
 6  
-
-1. Influencer rejects the request.  
-2. User is refunded his payment.  
-3. User is notified of rejection.  
+1. User registers on Chafity.  
+2. User searches for an influencer.  
+3. User sends a call request to his/her prefered influencer.  
+4. User pays with his credit card.  
+5. Influencer gets a call request.  
+6. Influencer rejects the request.  
+7. User is refunded his payment.  
+8. User is notified of rejection.  
 
 7  
-
+1. User registers on Chafity.  
+2. User searches for an influencer.  
+3. User sends a call request to his/her prefered influencer.  
+4. User pays with his credit card.  
+5. Influencer gets a call request.  
+6. Influencer accepts the request and schedules a call.  
 1. User rejects scheduled time  
 2. Influencer is notified of user's rejection  
-3. return to step 6  
+7. Influencer reschedules the call time.  
+7. User accepts the new rescheduled time.  
+8. Influencer gets notified of users acceptance.  
 
 ##### Donate to charities  
 **ID:** UC2  
@@ -55,13 +69,11 @@
 1. Influencer accepts message request.  
 2. The money is transferred to the charity’s bank account.  
 
-**Extensions**
+**Other scenarios**
 
-2
-
-1. Processing the payment fails.
+1. Influencer accepts message request.  
+2. Processing the payment fails.
 2. Charity organization is notified about the problem.
-3. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)  1. Charity organization solves the problem in 14 days.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Return to primary step 2.  
