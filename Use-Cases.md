@@ -86,7 +86,7 @@ ___
 
 
 
-##### Searching for Influencers  
+##### Searching for Influencers or Charities  
 **ID:** UC3  
 **Actor:** User  
 **Precondition:**  
@@ -102,7 +102,7 @@ ___
 
 **Extensions**  
   
-1. User searches for his preferred influenced  
+1. User searches for his preferred influencer or charity  
 2. No match is found  
 3. Message notifying about not finding match and suggesting to check the spelling will be displayed  
 
