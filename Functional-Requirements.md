@@ -67,7 +67,7 @@
 3. User sends a call request to his/her prefered influencer.  
 4. User pays with his credit card.  
 5. Influencer gets a call request.  
-6. Influencer accepts the request schedules a call.  
+6. Influencer accepts the request and schedules a call.  
 7. User accepts the scheduled time.  
 8. Influencer gets notified of users acceptance.  
 
@@ -102,6 +102,24 @@
 1. Influencer accepts message request.  
 2. The money is transferred to the charity’s bank account.  
 
+**Extensions**
+
+2
+
+1. Processing the payment fails.
+2. Charity organization is notified about the problem.
+3. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)  1. Charity organization solves the problem in 14 days.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Return to primary step 2.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 1. Charity organization fails to solve the problem in 14 days.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Influencer is notified about the problem and asked wether he/she wants to select another organization or refund the caller.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) 1. Influencer selects another organization.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Return to primary scenario step 2 (with new organization)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 1.Influencer selects to refund the caller.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Caller will be refunded.
+
+
 
 ##### Searching for Influencers  
 **ID:** UC3  
@@ -135,6 +153,6 @@
 
 **Primary scenario:**  
 
-1. User registers with LinkedIn.  
+1. User registers with LinkedIn account.  
 2. Chafity gets the user’s details through LinkedIn.  
 3. Chafity creates an account for the user using his/her LinkedIn details. 
