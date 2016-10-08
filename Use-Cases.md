@@ -25,7 +25,7 @@
 8. Influencer gets notified of users acceptance.  
 
 **Other scenarios:**  
-4  
+___
 1. User registers on Chafity.  
 2. User searches for an influencer.  
 3. User sends a call request to his/her prefered influencer.  
@@ -33,7 +33,7 @@
 5. Payment fails.  
 6. User is notified of it and is asked to try again.  
 
-6  
+___ 
 1. User registers on Chafity.  
 2. User searches for an influencer.  
 3. User sends a call request to his/her prefered influencer.  
@@ -43,7 +43,7 @@
 7. User is refunded his payment.  
 8. User is notified of rejection.  
 
-7  
+___
 1. User registers on Chafity.  
 2. User searches for an influencer.  
 3. User sends a call request to his/her prefered influencer.  
@@ -73,7 +73,7 @@
 
 1. Influencer accepts message request.  
 2. Processing the payment fails.
-2. Charity organization is notified about the problem.
+3. Charity organization is notified about the problem.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)  1. Charity organization solves the problem in 14 days.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Return to primary step 2.  
@@ -101,10 +101,10 @@
 2. User gets a response back from Chafity displaying the response on his query.  
 
 **Extensions**  
-2  
-
-1. No match is found  
-2. Message notifying about not finding match and suggesting to check the spelling will be displayed  
+  
+1. User searches for his preferred influenced  
+2. No match is found  
+3. Message notifying about not finding match and suggesting to check the spelling will be displayed  
 
 ##### Synchronizing with LinkedIn  
 **ID:** UC4  
@@ -121,3 +121,12 @@
 1. User registers with LinkedIn account.  
 2. Chafity gets the user’s details through LinkedIn.  
 3. Chafity creates an account for the user using his/her LinkedIn details. 
+
+**Other scenarios:**
+
+1.User is notified that there is problem with synchronizing with LinkedIn.
+2.The site suggests to try again in 10 minutes
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)  1. After 10 minutes the login is succesful  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Return to primary step 2.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 1. There is still a problem with it  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. The user is notified that Chafity will try to investigate the issues and suggests the user to create a default account without LinkedIn synchronization 
