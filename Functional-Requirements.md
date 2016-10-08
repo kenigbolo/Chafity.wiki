@@ -1,9 +1,9 @@
 ## Functional Requirements
-**1. The website offers the option to sign up through the default registration or by making a LinkedIn account.**
+**1. The website offers the option to sign up through the default registration or by making a LinkedIn account.** 
 
-**2. The website allows users with a LinkedIn account to login.**
+**2. The website allows users with a LinkedIn account to login.** [UC4](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#synchronizing-with-linkedin)
 
-**3. The website allows users to search for other users through the search tool. Users can be searched by name or company and search can be filtered by influencer's:**
+**3. The website allows users to search for other users through the search tool. Users can be searched by name or company and search can be filtered by influencer's:** [UC3](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#searching-for-influencers)
 * Location
 * Spoken languages
 * Industry
@@ -13,9 +13,9 @@
 * Years of experience
 
 
-**4. The website allows users to call other users if the caller pays money (if needed).**
+**4. The website allows users to call other users if the caller pays money (if needed).** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers)
 
-**5. The website displays sent messages to the user who recieves them and the reciever either responds or does not.**
+**5. The website displays sent messages to the user who recieves them and the reciever either responds or does not.**[UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers)
 
 **6.The website allows passive charity account to be created, which do not send or recieve messages, the charities collect donations that are made when users communicate with eachother.**
 
@@ -39,7 +39,7 @@
 
 **14. User has to be able to accept or reject scheduled call time.**
 
-**15. User must be able to change their prefferences (edit user profile).**
+**15. User must be able to change their preferences (edit user profile).**
 
 **16. User has to be able to leave his/her phone number for portal.**
 
