@@ -49,9 +49,9 @@ The system that we are building is meant for 3 main account types:
 * For Charities - This refers to any registered charity that meets certain criteria's to be determined by the Chafity team.
 * For Entrepreneurs/Business Minded Individuals aka Customers - The general public interested in networking with philanthropists and public/business figures.
 
-## Functional requirements
+## Usecases
 
-##### Call Influencers
+#### Call Influencers
 **ID:** UC1  
 **Actor:** User  
 **Precondition:**  
@@ -71,7 +71,7 @@ The system that we are building is meant for 3 main account types:
 3. User sends a call request to his/her prefered influencer.  
 4. User pays with his credit card.  
 5. Influencer gets a call request.  
-6. Influencer accepts the request schedules a call.  
+6. Influencer accepts the request and schedules a call.  
 7. User accepts the scheduled time.  
 8. Influencer gets notified of users acceptance.  
 
@@ -106,6 +106,24 @@ The system that we are building is meant for 3 main account types:
 1. Influencer accepts message request.  
 2. The money is transferred to the charity’s bank account.  
 
+**Extensions**
+
+2
+
+1. Processing the payment fails.
+2. Charity organization is notified about the problem.
+3. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)  1. Charity organization solves the problem in 14 days.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Return to primary step 2.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 1. Charity organization fails to solve the problem in 14 days.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Influencer is notified about the problem and asked wether he/she wants to select another organization or refund the caller.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) 1. Influencer selects another organization.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Return to primary scenario step 2 (with new organization)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 1.Influencer selects to refund the caller.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Caller will be refunded.
+
+
 
 ##### Searching for Influencers  
 **ID:** UC3  
@@ -139,9 +157,9 @@ The system that we are building is meant for 3 main account types:
 
 **Primary scenario:**  
 
-1. User registers with LinkedIn.  
+1. User registers with LinkedIn account.  
 2. Chafity gets the user’s details through LinkedIn.  
-3. Chafity creates an account for the user using his/her LinkedIn details.  
+3. Chafity creates an account for the user using his/her LinkedIn details. 
 
 ## Non-Functional Requirements
 The purpose of the non-functional requirements (also referred to as Quality of Service by the International Institute of Business Analysts, Business Analysis body of Knowledge) is to track the necessary information required to define business, technical and non-functional requirements.  
