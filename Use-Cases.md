@@ -127,9 +127,9 @@ ___
 1.User is notified that there is problem with synchronizing with LinkedIn.
 2.The site suggests to try again in 10 minutes
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)  1. After 10 minutes the login is succesful  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Return to primary step 2.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Return to primary step 2.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 1. There is still a problem with it  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. The user is notified that Chafity will try to investigate the issues and suggests the user to create a default account without LinkedIn synchronization 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. The user is notified that Chafity will try to investigate the issues and suggests the user to create a default account without LinkedIn synchronization 
 
 
 #### Make default account
@@ -147,9 +147,12 @@ ___
 1. User presses the register button on the landing page
 2. Chafity is asked information (email,password,Location,company,job,mobile number,years of experience)
 3. User chooses, while establishing his account, that he is an ordinary user, not an influencer aka his purpose on the site is to call influencers, not to take calls by others.
-3. Chafity creates an account for the user using the details he manually entered himself.
+4. Chafity creates an account for the user using the details he manually entered himself.
+
 ___
+
 **Other scenarios:**
+
 1. User presses the register button on the landing page
 2. Chafity is asked information (email,password,Location,company,job,mobile number,years of experience)
 3. User chooses, while establishing his account, that he is an influencer, not a user aka his purpose on the site is to take calls by others, not to call other influencers.
