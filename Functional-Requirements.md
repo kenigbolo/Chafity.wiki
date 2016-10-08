@@ -13,7 +13,7 @@
 * Years of experience
 
 
-**4. The website allows users to call other users if the messenger pays money if needed.**
+**4. The website allows users to call other users if the caller pays money (if needed).**
 
 **5. The website displays sent messages to the user who recieves them and the reciever either responds or does not.**
 
