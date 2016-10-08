@@ -6,10 +6,10 @@
 
 * Detailed requirements. At least 75% of the requirements identified and marked as in the scope of the work delivered at the end of the course are detailed in selected form (for example in use cases). Detailed requirements are in individual wiki pages/documents. Detailed requirements are accessible from the overall requirements list.
 
-* UI wireframes/mockups. Application UI is prototyped using wireframes or mockyps and the detailed requirements contain are linked to the corresponding UI screens.
+* UI wireframes/mockups. Application UI is prototyped using wireframes or mockups and the detailed requirements contain are linked to the corresponding UI screens.
 
-** Scope. The tasks are estimated and the estimates are synchronised with customer. The project plan indicates what tasks are delivered in the subsequent iterations. There is a clear picture of what will be ready after the course finishes.
+* Scope. The tasks are estimated and the estimates are synchronised with customer. The project plan indicates what tasks are delivered in the subsequent iterations. There is a clear picture of what will be ready after the course finishes.
 
-** Release notes. Release notes for the iteration are present. Reading the release notes gives an overview what features of the system are supported by the released version of the system and is thus input for the acceptance testing by the customer&course organizer. If delivered functionality contains known bugs, those issues are highlighted in release notes.
+* Release notes. Release notes for the iteration are present. Reading the release notes gives an overview what features of the system are supported by the released version of the system and is thus input for the acceptance testing by the customer&course organizer. If delivered functionality contains known bugs, those issues are highlighted in release notes.
 
-** Collaboration infrastructure is in use. There are traces in the collaboration and development infrastructure about the work done. Namely:
+* Collaboration infrastructure is in use. There are traces in the collaboration and development infrastructure about the work done. Namely:
