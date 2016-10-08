@@ -127,9 +127,13 @@ ___
 1.User is notified that there is problem with synchronizing with LinkedIn.
 2.The site suggests to try again in 10 minutes
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)  1. After 10 minutes the login is succesful  
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Return to primary step 2.  
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 1. There is still a problem with it  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. The user is notified that Chafity will try to investigate the issues and suggests the user to create a default account without LinkedIn synchronization 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. The user is notified that Chafity will try to investigate 
+the issues and suggests the user to create a default account without LinkedIn synchronization 
 
 
 #### Make default account
