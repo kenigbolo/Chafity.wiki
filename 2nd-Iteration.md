@@ -23,7 +23,11 @@ At least 75% of the requirements identified and marked as in the scope of the wo
 Application UI is prototyped using wireframes or mockups and the detailed requirements contain are linked to the corresponding UI screens.
 
 ### Scope. 
-The tasks are estimated and the estimates are synchronised with customer. The project plan indicates what tasks are delivered in the subsequent iterations. There is a clear picture of what will be ready after the course finishes.
+The tasks are estimated and the estimates are synchronised with customer. The project plan indicates what tasks are delivered in the subsequent iterations. There is a clear picture of what will be ready after the course.
+___Issues that need to be fixed and the tasks that need to finished before the 3rd iteration:___
+[Syncronization with Telia](https://github.com/kenigbolo/Chafity/issues/38)
+[Polishing the design](https://github.com/kenigbolo/Chafity/issues/39)
+[Payment workflow improvement](https://github.com/kenigbolo/Chafity/issues/40)
 
 ### Release notes. Release notes for the iteration are present.
 Reading the release notes gives an overview what features of the system are supported by the released version of the system and is thus input for the acceptance testing by the customer&course organizer. If delivered functionality contains known bugs, those issues are highlighted in release notes.
