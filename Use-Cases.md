@@ -139,13 +139,12 @@ ___
 
 1. User presses the register button on the landing page
 2. Chafity is asked information (email,password,Location,company,job,mobile number,years of experience)
-3. User chooses, while establishing his account, that he is an ordinary user, not an influencer aka his purpose on the site is to call influencers, not to take calls by others.
-4. Chafity creates an account for the user using the details he manually entered himself.
+3. Chafity creates an account for the user using the details he manually entered himself.
 
 ___
 
 **Other scenarios:**
-
+"""""
 1. User presses the register button on the landing page
 2. Chafity is asked information (email,password,Location,company,job,mobile number,years of experience)
 3. User chooses, while establishing his account, that he is an influencer, not a user aka his purpose on the site is to take calls by others, not to call other influencers.
@@ -153,3 +152,20 @@ ___
 5. User also adds the Charity to where the funds will be transferred if users start calling him and also adds the amount of funds that are transferred after each call.
 6. Chafity notifies the user that a verification process is underway and that it will take time before he is firmly established as an influencer in the Chafity community
 7. Chafity creates an account for the user using the details he manually entered himself.
+""""
+
+#### Create Charity account
+**ID:** UC6
+**Actor:** Admin  
+**Precondition:**
+1- Admin account is logged in 
+**Post conditions:**  
+
+1. The Charity account is created.
+2. Ifluencers can choose the new Charity account as the Charity that collect donations from calls.
+
+**Primary scenario:**  
+
+1. The Charity gets in contact with the administrator to create its own account.
+2. The Charity forwards its name, registration number, aadress, bank details that are necesarry in the account creation process.
+3. The admin creates the Charity account after verifying the legitimacy of the Charity.
