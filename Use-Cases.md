@@ -127,7 +127,9 @@ ___
 
 #### Make default account
 **ID:** UC5
+
 **Actor:** User  
+
 **Precondition:**
 1- No preconditions necesarry  
 **Post conditions:**  
@@ -143,20 +145,12 @@ ___
 
 ___
 
-**Other scenarios:**
-"""""
-1. User presses the register button on the landing page
-2. Chafity is asked information (email,password,Location,company,job,mobile number,years of experience)
-3. User chooses, while establishing his account, that he is an influencer, not a user aka his purpose on the site is to take calls by others, not to call other influencers.
-4. User adds more details regarding his requested status to be known as an influencer. The details are as follows: Spoken languages, Industry, Interests, Company size aka amount of workers,Years of experience.
-5. User also adds the Charity to where the funds will be transferred if users start calling him and also adds the amount of funds that are transferred after each call.
-6. Chafity notifies the user that a verification process is underway and that it will take time before he is firmly established as an influencer in the Chafity community
-7. Chafity creates an account for the user using the details he manually entered himself.
-""""
 
 #### Create Charity account
 **ID:** UC6
+
 **Actor:** Admin  
+
 **Precondition:**
 1- Admin account is logged in 
 **Post conditions:**  
