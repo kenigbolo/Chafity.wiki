@@ -1,9 +1,11 @@
 ## Functional Requirements
-**1. The website offers the option to sign up through the default registration or by making a LinkedIn account.** [UC5](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#make-default-account) and [UC4](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#synchronizing-with-linkedin)
+**1. The website offers the option to sign up through the default registration or by making a LinkedIn account.** [UC5](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#make-default-account) and [UC4](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#synchronizing-with-linkedin) 
 
 **2. The website allows users with a LinkedIn account to login.** [UC4](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#synchronizing-with-linkedin)
+[Issue#9](https://github.com/kenigbolo/Chafity/issues/9)
 
-**3. The website allows users to search for other users through the search tool. Users can be searched by name or company and search can be filtered by influencer's:** [UC3](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#searching-for-influencers)
+
+**3. The website allows users to search for other users through the search tool. Users can be searched by name or company and search can be filtered by influencer's:** [UC3](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#searching-for-influencers) [Issue#13](https://github.com/kenigbolo/Chafity/issues/13)
 * Location
 * Spoken languages
 * Industry
@@ -31,7 +33,7 @@
 
 **10. User has to be able to search charity organization if desired organization is not amongst most popular ones.** [UC3](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#searching-for-influencers)
 
-**11. User has to be able to choose charity organisation the money will be donated to.** [UC5](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#make-default-account)
+**11. User has to be able to choose charity organisation the money will be donated to.** [UC5](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#make-default-account) [Issue#11](https://github.com/kenigbolo/Chafity/issues/11)
 
 **12. User has to be able to send other users requests to schedule call.** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers)
 
