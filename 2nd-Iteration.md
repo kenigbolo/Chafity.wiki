@@ -1,10 +1,10 @@
 ### Corrections from the 1st iteration
-We have added more Functional Requirements and linked them with different Use Cases (that also have been updated) , so all activities that can be done in the website are firmly established and explained.
+___We have added more Functional Requirements and linked them with different Use Cases (that also have been updated) , so all activities that can be done in the website are firmly established and explained.___
 
 
 ### Application.
 The functionality in the application covers at least one of the core use cases (peripheral use cases such as login/logout do not count towards being core use cases). The provided functionality is tested and works. User can access the delivered functionality and test it's behaviour with minimal additional assistance. The provided functionality is either bug-free or known bugs (which must not block the testing of the functionality) are registered in the issue tracker. The functionality provided by the system reflects what is indicated in the release notes.
-
+___All use cases are working in the half-complete build right now, but they are working with different bugs, please check the issue tracker.___
 
 ### Build process and deployment 
 The procedure for building the application is simple. Ideally it should be just a matter of running a script. If additional steps are needed to build the application, they should be clearly explained and easy to follow. If the application requires deployment, it should also be very simple to deploy the application.
