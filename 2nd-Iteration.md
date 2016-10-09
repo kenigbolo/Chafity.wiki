@@ -9,7 +9,7 @@ The functionality in the application covers at least one of the core use cases (
 ### Build process and deployment 
 The procedure for building the application is simple. Ideally it should be just a matter of running a script. If additional steps are needed to build the application, they should be clearly explained and easy to follow. If the application requires deployment, it should also be very simple to deploy the application.
 
-_The product can be activated on any machine, by cloning or downloading the [GitHub repository](https://github.com/kenigbolo/Chafity.git). There is a 'README.md' file that is a tutorial of how to launch the build using RubyMine, which is necesarry for running because the product has been written using Ruby on Rails._
+_The product can be activated on any machine, by cloning or downloading the [GitHub repository](https://github.com/kenigbolo/Chafity.git). There is a 'README.md' file that is a tutorial of how to launch the platform using the command line._
 
 ## Continuous Integration. 
 There is a CI environment present. There is a trace that the CI processes have been running for at least a week. The environment at minimum monitors the VCS in use, checks out the new code, builds it and deploys the application on a server (if applicable) or makes the executable file available somewhere where customer and course organiser can access it. In case of the errors it reports the errors to the team.
