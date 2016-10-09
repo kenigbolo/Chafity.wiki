@@ -50,11 +50,8 @@ ___
 4. User pays with his credit card.  
 5. Influencer gets a call request.  
 6. Influencer accepts the request and schedules a call.  
-1. User rejects scheduled time  
-2. Influencer is notified of user's rejection  
-7. Influencer reschedules the call time.  
-7. User accepts the new rescheduled time.  
-8. Influencer gets notified of users acceptance.  
+1. User sends a message asking for a different call time 
+2. Influencer and user tries to schedule a fitting call time. 
 
 ##### Donate to charities  
 **ID:** UC2  
@@ -125,15 +122,7 @@ ___
 **Other scenarios:**
 
 1.User is notified that there is problem with synchronizing with LinkedIn.
-2.The site suggests to try again in 10 minutes
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a)  1. After 10 minutes the login is succesful  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Return to primary step 2.  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) 1. There is still a problem with it  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. The user is notified that Chafity will try to investigate 
-the issues and suggests the user to create a default account without LinkedIn synchronization 
+2.User tries again.
 
 
 #### Make default account
