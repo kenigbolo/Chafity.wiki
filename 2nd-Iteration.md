@@ -39,7 +39,6 @@ Reading the release notes gives an overview what features of the system are supp
 
 ### Collaboration infrastructure is in use. 
 There are traces in the collaboration and development infrastructure about the work done. Namely:
-
-    The version control system being used regularly and by several or preferably all team members. Commits are linked to a task registered in the issue tracker. The released version is tagged.
+The version control system being used regularly and by several or preferably all team members. Commits are linked to a task registered in the issue tracker. The released version is tagged.
     Requirements in wiki or other documents are updated regularly. Minutes of meetings with customers are recorded. Changes in the requirements are recorded, if such changes have occurred.
     The issue tracking system is used regularly and kept up-to-date. The completed issues are marked as such. New     issues being added when required and assigned to project team members. Issues are linked to a detailed requirement (whenever this link makes sense). The set of issues is complete relative to the current snapshot of the requirements. The issues/tasks are at an adequate level of granularity. All issues are assigned to a team members. All issues have a deadline.
