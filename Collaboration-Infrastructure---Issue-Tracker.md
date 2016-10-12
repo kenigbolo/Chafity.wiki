@@ -1,1 +1,1 @@
-* **Issue Tracker:** We will use [Trello](https://trello.com/b/IkdjgKNV/chafity) for the time being and later on switch to [Jira](https://chafity.atlassian.net)
+* **Issue Tracker:** On first itteration we used [Trello](https://trello.com/b/IkdjgKNV/chafity). Currently we are using github issue tracker.
