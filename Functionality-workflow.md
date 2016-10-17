@@ -5,4 +5,5 @@
 
 
 ### Scope  
+_EDIT: This applies only to the 1st iteration. To see the scope of the other iterations go (here)[https://github.com/kenigbolo/Chafity/wiki/2nd-Iteration#scope] and the issue tracker is (here)[https://github.com/kenigbolo/Chafity/issues]_
 All planned tasks, task estimations, task descriptions and task priority can be found on our Project Management System/Issue Tracker [here](https://trello.com/b/IkdjgKNV/chafity).
