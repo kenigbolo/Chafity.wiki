@@ -45,3 +45,12 @@ Responsibilities include (but are not limited to):
 * Data management
 * Platform maintenance
 * Collaboration with the team
+
+## 15.10.2016
+## Notes on changes after 2nd iteration
+
+Overall some people have specialized on different aspects of the project regarding the skills that the teammembers feature. Since Stephen and Fortunat have more experience in Ruby on Rails, then the coding part is mostly done by them while Kevin and Kristjan provide support by giving advice and counseling on the different issues(bugs that naturally come with writing code.
+Stephen has written a lot because he is the back-end expert but right now back-end is basically complete and the focus will change more on front-end where Fortunat and Kevin will come in and code more. Fortunat and Stephen have done a lot of pair-programming on Stephens machine, so that also explains the different commit-ratios.
+
+Kevin and Kristjan have focused on writing the documentation for the project i.e they have added the different requirements, use cases, description of the different project phases and mock-up was also done by them. Kevin has taken up the role of 'secretary' basically, because he often writes all the documentation from meeting and logs everything that is important and of value.
+
