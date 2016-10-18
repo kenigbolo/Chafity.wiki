@@ -33,6 +33,8 @@ ___Issues that need to be fixed and the tasks that need to finished before the 3
 
 3. [Payment workflow improvement](https://github.com/kenigbolo/Chafity/issues/40)
 
+4. [Improve database file](https://github.com/kenigbolo/Chafity/issues/52)
+
 ### Release notes. Release notes for the iteration are present.
 Reading the release notes gives an overview what features of the system are supported by the released version of the system and is thus input for the acceptance testing by the customer&course organizer. If delivered functionality contains known bugs, those issues are highlighted in release notes.
 [Release version with notes](https://github.com/kenigbolo/Chafity/releases/tag/v0.2)
