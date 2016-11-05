@@ -16,8 +16,11 @@ All requirements are identified, those completed during the course are all in th
 ### Scope. 
 There is a clear picture of what will be ready after the course finishes. The tasks for the last iteration are planned and assigned in the issue tracker. The issues that we will deal with for the 4th iteration:
 1. [Add email confirmation link](https://github.com/kenigbolo/Chafity/issues/70)
+
 2. [Welcome email automation](https://github.com/kenigbolo/Chafity/issues/71)
+
 3. [Payment confirmation by email](https://github.com/kenigbolo/Chafity/issues/72)
+
 4. [User can suggest charities](https://github.com/kenigbolo/Chafity/issues/73)
 
 
