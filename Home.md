@@ -4,7 +4,7 @@ Welcome to the Chafity wiki!
 
 * [1st Iteration](https://github.com/kenigbolo/Chafity/wiki/1st-Iteration) `Deadline 19th September`  
 * [2nd Iteration](https://github.com/kenigbolo/Chafity/wiki/2nd-Iteration) `Deadline 10th October`  
-* [3rd Iteration]() `Deadline 7th September`
+* [3rd Iteration](https://github.com/kenigbolo/Chafity/wiki/3rd-Iteration) `Deadline 7th Novermber`
 * [4th Iteration]() `Deadline 5th December`
 
 ## Other Deadlines  
