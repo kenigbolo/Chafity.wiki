@@ -24,6 +24,8 @@ There is a clear picture of what will be ready after the course finishes. The ta
 
 4. [User can suggest charities](https://github.com/kenigbolo/Chafity/issues/73)
 
+5. [Add Telia integration](https://github.com/kenigbolo/Chafity/issues/75)
+
 
 ### Release notes.
  Release notes for the iteration are present. Reading the requirements gives input for testing the application - from the requirements it is clear what has been added or modified to the application since the last release and what bugs are fixed. If delivered functionality contains known bugs, those issues are highlighted in release notes.
