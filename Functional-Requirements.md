@@ -1,8 +1,14 @@
 ## Functional Requirements
-**1. The website offers the option to sign up through the default registration or by making a LinkedIn account.** [UC5](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#make-default-account) and [UC4](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#synchronizing-with-linkedin) 
+_NOTE: Click UC links to see the flow in the UI demo._
+**1. The website offers the option to sign up through the default registration or by making a LinkedIn account.** 
+* [UC5- Make default account](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#make-default-account)
 
-**2. The website allows users with a LinkedIn account to login.** [UC4](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#synchronizing-with-linkedin)
-[Issue#9](https://github.com/kenigbolo/Chafity/issues/9)
+* [UC4- synchronizing-with-linkedin](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#synchronizing-with-linkedin) 
+
+**2. The website allows users with a LinkedIn account to login.** 
+* [UC4](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#synchronizing-with-linkedin)
+
+* [Issue#9](https://github.com/kenigbolo/Chafity/issues/9)
 
 
 **3. The website allows users to search for other users through the search tool. Users can be searched by name or company and search can be filtered by influencer's:** [UC3](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#searching-for-influencers) [Issue#13](https://github.com/kenigbolo/Chafity/issues/13)
