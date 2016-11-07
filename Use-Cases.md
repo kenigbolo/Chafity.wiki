@@ -8,21 +8,21 @@
 
 **Post conditions:**
   
-1. The influencer gets the message of the request  
-2. The influencer can either accept or deny the request  
-3. If the request is accepted then the money is reserved for the Influencers selected charity.  
+1. [The influencer gets the message of the request](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831).
+2. [The influencer can either [accept](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197960034) or [deny](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959935) the request](  
+3. [If the request is accepted then the money is reserved for the Influencers selected charity.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831)  
 4. The user gets a notification of acceptance or rejection  
 
 **Primary scenario:**  
 
-1. User registers on Chafity.  
-2. User searches for an influencer.  
-3. User sends a call request to his/her prefered influencer.  
+1. [User registers on Chafity.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959829)  
+2. [User searches for an influencer.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959710)  
+3. [User sends a call request to his/her prefered influencer.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197960016)  
 4. User pays with his credit card.  
-5. Influencer gets a call request.  
-6. Influencer accepts the request and schedules a call.  
-7. User accepts the scheduled time.  
-8. Influencer gets notified of users acceptance.  
+5. [Influencer gets a call request.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197960016)  
+6. [Influencer accepts the request and schedules a call.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959825)  
+7. [User accepts the scheduled time.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197960034)  
+8. [Influencer gets notified of users acceptance.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831)  
 
 **Other scenarios:**  
 ___
@@ -94,8 +94,8 @@ ___
 
 **Primary scenario:**  
 
-1. User searches for his preferred influenced  
-2. User gets a response back from Chafity displaying the response on his query.  
+1. [User searches for his preferred influenced](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959710)  
+2. [User gets a response back from Chafity displaying the response on his query.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959720)  
 
 **Extensions**  
   
@@ -115,7 +115,7 @@ ___
 
 **Primary scenario:**  
 
-1. User registers with LinkedIn account.  
+1. [User registers with LinkedIn account.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959942)  
 2. Chafity gets the user’s details through LinkedIn.  
 3. Chafity creates an account for the user using his/her LinkedIn details. 
 
@@ -139,9 +139,9 @@ ___
 
 **Primary scenario:**  
 
-1. User presses the register button on the landing page
-2. Chafity is asked information (email,password,Location,company,job,mobile number,years of experience)
-3. Chafity creates an account for the user using the details he manually entered himself.
+1. [User presses the register button on the landing page](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959829)
+2. [Chafity is asked information (email,password,Location,company,job,mobile number,years of experience)](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959844)
+3. [Chafity creates an account for the user using the details he manually entered himself.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959847)
 
 ___
 
