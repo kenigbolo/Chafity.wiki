@@ -1,5 +1,6 @@
 ## Functional Requirements
 _NOTE: Click UC links to see the flow in the UI demo._
+
 **1. The website offers the option to sign up through the default registration or by making a LinkedIn account.** 
 * [UC5- Make default account](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#make-default-account)
 
