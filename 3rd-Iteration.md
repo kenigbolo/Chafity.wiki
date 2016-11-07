@@ -1,3 +1,4 @@
+
 ### Application. 
 The functionality in the application covers all core [use cases](https://github.com/kenigbolo/Chafity/wiki/Use-Cases). The provided functionality is tested and works. [User can access the delivered functionality and test it's behaviour with minimal additional assistance.](http://chafity.herokuapp.com/) The provided functionality is either bug-free or known bugs (which must not block the testing of the functionality) are registered in the [issue tracker](https://github.com/kenigbolo/Chafity/issues). The functionality provided by the system reflects what is indicated in the [release notes](https://github.com/kenigbolo/Chafity/releases).
 
@@ -33,9 +34,6 @@ There is a clear picture of what will be ready after the course finishes. The ta
 ### Release notes.
  Release notes for the iteration are present. Reading the requirements gives input for testing the application - from the requirements it is clear what has been added or modified to the application since the last release and what bugs are fixed. If delivered functionality contains known bugs, those issues are highlighted in release notes.
 
-### Collaboration infrastructure is in use on a regular basis (not just activity a few days before the deadlines). There are traces in the collaboration and development infrastructure about the work done. Namely:
+Collaboration infrastructure is in use on a regular basis (not just activity a few days before the deadlines). There are traces in the collaboration and development infrastructure about the work done. Namely:
 
-### The version control system being used regularly and by all several team members. Commits are linked to a task registered in the issue tracker. The released version is tagged.
-
-Requirements in wiki or other documents are maintained and up-to-date on a regular basis. Minutes of meetings with customers are recorded. Changes in the requirements are being recorded, if such changes have occurred.
-The issue tracking system is used regularly and kept up-to-date. The completed issues are marked as such (when they are completed and not "in batch" towards the end of the iteration). New issues being added when they arise and assigned to project team members. Issues are linked to a detailed requirement (whenever this link makes sense). The set of issues is complete relative to the current snapshot of the requirements. The issues/tasks are at an adequate level of granularity. All issues are assigned to a team member. All issues have a deadline.
+_Note: The work devided by the team-members was divided simply put: Kenigbolo and Fortunat worked on mainly the back-end part aka they tweaked that database and wrote code that added new features and fixed some old bugs. Kevin documented ALL meetings with both the mentor and client, also documented and added pages to the wiki and updated it during the work as well. Kevin added links between UI charts, requirements, issues and use cases. Kristjan wrote tests.
