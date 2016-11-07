@@ -6,12 +6,15 @@ The functionality in the application covers all core [use cases](https://github.
 
 ### Automated tests 
 There are automated tests present. The tests verify application's core functionality. The tests must cover at least two core use cases. The tests are created in a reproducible way, most likely in a form of a build script. The tests can be run with minimal additional effort.
+_we have implemented Ruby's own automatic test systems. For UI tests we are using [Cucumber](https://cucumber.io/) that mainly work with [features and flows](https://github.com/kenigbolo/Chafity/tree/master/features).
+
+For Unit tests we are using [Rspec](http://rspec.info/) that mainly deals with the [database](https://github.com/kenigbolo/Chafity/tree/master/spec).
 
 ### Continuous Integration. 
 There is a CI environment present. There is a trace that the CI processes have been running throughout the iteration. Since the last iteration, we have removed [CircleCI](https://circleci.com/gh/kenigbolo/Chafity) so the only CI environment that we use is [TravisCI](https://travis-ci.org/kenigbolo/Chafity/).
 
 ### Requirements. 
-All requirements are identified, those completed during the course are all in their final form. Detailed requirements are in individual wiki pages/documents. Detailed requirements are accessible from the overall requirements list. Requirements dealing with UI interactions are complemented with UI prototype.
+All requirements are identified, those completed during the course are all in their final form. Detailed requirements are in individual wiki pages/documents. Detailed requirements are accessible from the overall requirements list. Requirements dealing with UI interactions are complemented with [UI prototype](https://projects.invisionapp.com/share/MP8ZY3XYR#/197959929_01-Home). Check out our [functional requirements](https://github.com/kenigbolo/Chafity/wiki/Functional-Requirements).
 
 ### Scope. 
 There is a clear picture of what will be ready after the course finishes. The tasks for the last iteration are planned and assigned in the issue tracker. The issues that we will deal with for the 4th iteration:
