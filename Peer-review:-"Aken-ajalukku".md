@@ -14,3 +14,4 @@ Our review is divided using three points:
 ### Installation test
 
 ### Acceptance test
+* Functional requirements and use cases test.
