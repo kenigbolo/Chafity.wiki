@@ -10,6 +10,22 @@ Our review is divided using three points:
 * Acceptance test
 
 ### Code review
+* There’s inconsistency in the amount of comments used throughout the code for example the class „JourneyAdapter“ is cluttered with comments having a comment even in front of return statement whereas class „JourneyFragment“ doesn’t have a single comment. 
+ 
+_Suggestion: your code describes itself quite well most of time and therefore I don’t think that you should add too many new comments, but the class “JourneyAdapter” seems to have some comments that don’t give much information and therefore should be removed._
+
+* The code itself is very clean and easy to read even when there are not that many comments (I actually found the code to be easier to read when there weren’t comments), method names and variable names are descriptive and there aren’t many methods that are very long.
+
+* In class „Journey“ on line 30 list of PointOfInterest-s is called „allpoi“ (lower case p). 
+
+_Suggestion: call that list „allPoi“ or even better „allPois“._
+
+* There were also lines slightly exceeding recommended length set by android studio in class „PointOfInterest“ on lines 30 and 34, in class „GeofenceTransitionsReceiver“ on line 55, in class „DirectionsTask“ on line 55, in class „DirectionsTaskResponse“ on line 22 and in class „Journey“ on line 30. It seems though that some effort was made to avoid doing so as there are many lines that are cut to pieces and distributed to multiple lines. 
+
+_Suggestion: distribute the before mentioned lines to multiple lines._
+
+All in all the code was easy and pleasant to read, method and variable names were logically chosen. There was only one typo that we were able to spot and some lines that were maybe slightly longer that they should be.
+
 
 ### Installation test
 The team downloaded the project and made it run correctly on Android Studio with both the virtual emulator and with a normal mobile phone as well. The problems that we faced.
@@ -54,6 +70,8 @@ True, I understood that the functions that are assosciated with these settings w
 Indeed, after looking through all earlier commits, the first thing I noticed is that basically no tests pass. By talking to the dev-team, I found out that the "Aken ajalukku" product is using Greenhouse CI for continous integration. Greenhouse is quite new and I have heard that other platforms using it's CI also have issues, mainly the same issue of not getting positive tests. 
 
 The review-team conducted automated tests using Gradles own system and everything was running and passing 100%. The dev-team also showed me pictures that proved that they indeed have Greenhouse tests running, but they just all fail because of Greenhouses own buggy product.
+
+In addition to all that the review team would suggest to use the physical menu button on phone to open the drawer (and later close it).
 
 ### In conclusion
 
