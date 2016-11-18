@@ -15,6 +15,7 @@ Our review is divided using three points:
 The team downloaded the project and made it run correctly on Android Studio with both the virtual emulator and with a normal mobile phone as well. The problems that we faced.
 * The application did not finish building correctly straight away. The problem came from Android Studio itself, turns out that my IDE is not the latest version. Updating Android Studio from 2.1.8 to 2.2.2 fixed the issue.
 Suggestion: _In the build instruction please specify that the Android Studio version must be atleast 2.2_
+* Running the app from Android Studio with a normal mobile phone did not work right away because the default Google Maps API key can't work with a new device. Once again, after talking to the main developer of the product he added my devices API key to the product so after 5-10 minutes of tweaking the product ran smoothly on my device.
 Other then that little issue there were not problems building the product.
 
 ### Acceptance test
@@ -27,6 +28,7 @@ After analysing the functional requirements/use cases/project vision and reading
 * User can start a journey from the detailed journey view _-True_
 * When the app is not in the foreground, the user will receive notifications about nearby PoIs _-True_
 * User can disable notifications from the settings menu _-True, but with a small bug_
+_When trying to change the "Notification" setting from on to off or the other way around then the app **crashes** and restarts. The Notification change is implemented, but the crash seems odd, the review-team suggests to look into "Android Studio Notifications"
 
 The "While on journey" and "While not on journey" subcategories also talk about functions that are implemented and after testing the product, it turned out that all the functions that were talked about indeed work.
 
@@ -42,3 +44,6 @@ Indeed, after looking through all earlier commits, the first thing I noticed is 
 The review-team conducted automated tests using Gradles own system and everything was running and passing 100%. The dev-team also showed me pictures that proved that they indeed have Greenhouse tests running, but they just all fail because of Greenhouses own buggy product.
 
 ### In conclusion
+
+After thorough investigation of the code, features and design of the product the review-team concluded that the product in its current state is quite good and should be pretty succesfull once the small issues are dealt with and the missing features are also implimented. The review-team was impressed that the video player function already works a 100% and that the release .apk file makes the product run right away.
+
