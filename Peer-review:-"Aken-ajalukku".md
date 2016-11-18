@@ -23,6 +23,7 @@ After analysing the functional requirements/use cases/project vision and reading
 
 **[Release notes](https://github.com/rasmussaks/aken-ajalukku/releases)**
 * Map with fake locations and data _-True_
+_Suggestion: Look into maybe making the GPS work without internet, right now it seems that the product cannot find the real-time location of the device without a internet connection._
 * User can tap on the download button on top of the detailed view to download data about the PoI _-True_
 * User can access the settings menu _-True_
 * User can start a journey from the detailed journey view _-True_
