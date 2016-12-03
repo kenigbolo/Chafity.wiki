@@ -1,6 +1,6 @@
 ## Use Cases
 
-#### Call Influencers
+#### Call Influencers who accepts
 **ID:** UC1  
 **Actor:** User  
 **Precondition:**  
@@ -9,9 +9,8 @@
 **Post conditions:**
   
 1. [The influencer gets the message of the request](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831).
-2. [The influencer can either [accept](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197960034) or [deny](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959935) the request](  
-3. [If the request is accepted then the money is reserved for the Influencers selected charity.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831)  
-4. The user gets a notification of acceptance or rejection  
+2. [The money is reserved for the Influencers selected charity.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831)  
+3. [User gets notified of users acceptance.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831)   
 
 **Primary scenario:**  
 
@@ -33,25 +32,6 @@ ___
 5. Payment fails.  
 6. User is notified of it and is asked to try again.  
 
-___ 
-1. User registers on Chafity.  
-2. User searches for an influencer.  
-3. User sends a call request to his/her prefered influencer.  
-4. User pays with his credit card.  
-5. Influencer gets a call request.  
-6. Influencer rejects the request.  
-7. User is refunded his payment.  
-8. User is notified of rejection.  
-
-___
-1. User registers on Chafity.  
-2. User searches for an influencer.  
-3. User sends a call request to his/her prefered influencer.  
-4. User pays with his credit card.  
-5. Influencer gets a call request.  
-6. Influencer accepts the request and schedules a call.  
-1. User sends a message asking for a different call time 
-2. Influencer and user tries to schedule a fitting call time. 
 
 ##### Donate to charities  
 **ID:** UC2  
@@ -163,3 +143,71 @@ ___
 1. The Charity gets in contact with the administrator to create its own account.
 2. The Charity forwards its name, registration number, aadress, bank details that are necesarry in the account creation process.
 3. The admin creates the Charity account after verifying the legitimacy of the Charity.
+
+
+#### Call Influencers who rejects
+**ID:** UC7  
+**Actor:** User  
+**Precondition:**  
+1-The user must have been registered on the platform  
+
+**Post conditions:**
+  
+1. [The influencer gets the message of the request](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831).
+2. The user gets a notification of rejection
+
+**Primary scenario:**  
+
+1. [User registers on Chafity.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959829)  
+2. [User searches for an influencer.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959710)  
+3. [User sends a call request to his/her prefered influencer.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197960016)  
+4. User pays with his credit card.  
+5. [Influencer gets a call request.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197960016)  
+6. [Influencer rejects the call.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959935)
+7. User is refunded his payment.  
+8. User is notified of rejection. 
+**Other scenarios:**  
+___
+1. User registers on Chafity.  
+2. User searches for an influencer.  
+3. User sends a call request to his/her prefered influencer.  
+4. User tries paying with his credit card
+5. Payment fails.  
+6. User is notified of it and is asked to try again.  
+
+
+#### Reschedule
+**ID:** UC8 
+**Actor:** User  
+**Precondition:**  
+1-The user must have been registered on the platform 
+2-The influencer must have accepted the call
+
+**Post conditions:**
+  
+1. [The influencer gets the message of the request](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831).
+2. [The money is reserved for the Influencers selected charity.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831)  
+3. The user gets a notification of acceptance  
+4. The user requests a reschedule.
+5. The influencer and user accept the new scheduled time
+
+**Primary scenario:**  
+
+1. [User registers on Chafity.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959829)  
+2. [User searches for an influencer.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959710)  
+3. [User sends a call request to his/her prefered influencer.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197960016)  
+4. User pays with his credit card.  
+5. [Influencer gets a call request.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197960016)  
+6. [Influencer accepts the request and schedules a call.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959825)  
+7. User sends a message asking for a different call time 
+8. Influencer and user find a more fitting call time.
+9. [Influencer gets notified of users acceptance.](https://projects.invisionapp.com/share/MP8ZY3XYR#/screens/197959831)  
+
+**Other scenarios:**  
+___
+1. User registers on Chafity.  
+2. User searches for an influencer.  
+3. User sends a call request to his/her prefered influencer.  
+4. User tries paying with his credit card
+5. Payment fails.  
+6. User is notified of it and is asked to try again.  
