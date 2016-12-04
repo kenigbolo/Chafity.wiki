@@ -1,4 +1,4 @@
-###Application. 
+### ###Application. 
 
 Again, the most important deliverable awarded with the most points. The functionality in the application covers all requirements defined by [functional](https://github.com/kenigbolo/Chafity/wiki/Functional-Requirements) and [non-functional](https://github.com/kenigbolo/Chafity/wiki/Non-Functional-Requirements) requirements. The provided functionality is tested and works. User can access the delivered functionality and test it's behaviour with minimal additional assistance. The functionality provided by the system reflects what is indicated in the release notes. Note that even though I am not grading requirements directly, I will still verify the correctness of the application via comparing the requirements and application, so I can only recommend to keep the requirements up to date.
 
@@ -9,6 +9,9 @@ Again, the most important deliverable awarded with the most points. The function
 ###Automated tests
 
 There are automated tests present. The tests verify application's core functionality. The tests must cover most of the core [use cases](https://github.com/kenigbolo/Chafity/wiki/Use-Cases). The tests are created in a reproducible way, most likely in a form of a build script. The tests can be run with minimal additional effort.
+
+[**Manual Tests**](https://github.com/kenigbolo/Chafity/wiki/Manual-Tests)
+
 
 ###Verifying non-functional requirements'.
 
@@ -43,4 +46,6 @@ Collaboration infrastructure is in use regularly; the requirements are the same 
 
 
 
-_Note: The work_
+_Note: The work was divided well. Stephen wrote the back end part of the platform i.e implemented many different features. Fortunat wrote the front end part aka polished and improved the design and UI. They also corrected a lot of database bugs and other issues. Kevin and Kristjan did the peer-review of the project "Aken ajalukku". Kristjan did the code review and Kevin did the other parts like installation, acceptence and so on. Kristjan also wrote some additional manual tests. Kevin wrote most of the documentation regarding this iteration, linking different sites,using JMeter testing out functionalities, putting out the last release etc. _
+
+_Note 2: Use cases and functional requirements were updated. Also the herokuapp site is up-to-date and running._
