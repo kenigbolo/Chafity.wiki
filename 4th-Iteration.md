@@ -28,6 +28,12 @@ There is a [CI environment](https://travis-ci.org/kenigbolo/Chafity/) present. T
 
 Release notes. Release notes for the iteration are present. Reading the requirements gives input for testing the application - from the requirements it is clear what has been added or modified to the application since the last release and what bugs are fixed. If delivered functionality contains known bugs, those issues are highlighted in release notes.
 
-[Response to the review.]() 
+[Response to the review.](https://github.com/kenigbolo/Chafity/wiki/Peer-review-response) 
 
 Collaboration infrastructure is in use regularly; the requirements are the same as in previous iteration.
+
+
+
+
+
+_Note: The work_
