@@ -14,11 +14,18 @@ There are automated tests present. The tests verify application's core functiona
 
 You demonstrate how you performed verification on at least two different non-functional requirements. On most applications I recommend to select the requirements from the performance and usability categories. If you decide to verify different aspects, I recommend to consult with me first.
 
-NFR7: Performance
+* NFR7: Performance: Using JMeter I ran 1000 threads (aka users) with a ramp-up time of 1 second, these were the results:
+![](http://i.imgur.com/puFjSVl.png)
 
 
-NFR8: The platform has been tested on the next website browsers and screen-shots were take that verify compability.
-[Google Chrome 31.0 and above](http://i.imgur.com/9BoxRgl.png), [Mozilla Firefox 30 and above](http://i.imgur.com/Qhl3kt5.png), [Internet Explorer 10 and above](http://i.imgur.com/gwdLr1T.png), [Opera 2013 and above](http://i.imgur.com/3j7lkUX.png), [Microsoft Edge 21 and above](http://i.imgur.com/jt0FrJO.png), Safari 9.13 and abov
+In comparison I tested with the same parameters on www.google.com and these were the results.
+![](http://i.imgur.com/OX29BJ2.png)
+
+* NFR8: Compability:  The platform has been tested on the next website browsers and screen-shots were take that verify compability. [Google Chrome 31.0 and above](http://i.imgur.com/9BoxRgl.png), 
+[Mozilla Firefox 30 and above](http://i.imgur.com/Qhl3kt5.png), 
+[Internet Explorer 10 and above](http://i.imgur.com/gwdLr1T.png), 
+[Opera 2013 and above](http://i.imgur.com/3j7lkUX.png),
+[Microsoft Edge 21 and above](http://i.imgur.com/jt0FrJO.png), Safari 9.13 and abov
 
 
 
