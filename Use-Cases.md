@@ -81,7 +81,8 @@ ___
   
 1. User searches for his preferred influencer or charity  
 2. No match is found  
-3. Message notifying about not finding match and suggesting to check the spelling will be displayed  
+3. Message notifying about not finding match and suggesting to check the spelling will be displayed
+4. If user searched for charity, then the site gives an option to suggest the missing charity  
 
 ##### Synchronizing with LinkedIn  
 **ID:** UC4  
