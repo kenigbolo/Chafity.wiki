@@ -18,9 +18,9 @@ _NOTE: Click UC links to see the flow in the UI demo._
 * Industry
 
 
-### **4. The website allows users to connect with influencers if the caller donates money .** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers) [UC2](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#donate-to-charities)
+### **4. The website allows users to connect with influencers if the caller donates money .** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers-who-accepts) [UC2](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#donate-to-charities)
 
-### **5. The website displays sent messages to the user who recieves them and the reciever either responds or does not.**[UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers)[UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers)
+### **5. The website displays sent messages to the user who recieves them and the reciever either responds or does not.**[UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers-who-accepts)[UC7](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers-who-rejects)
 
 ### **6.The website allows passive charity account to be created, which do not send or recieve messages, the charities collect donations that are made when users communicate with eachother.** [UC6](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#create-charity-account)
 
@@ -36,11 +36,9 @@ _NOTE: Click UC links to see the flow in the UI demo._
 
 ### **10. User has to be able to choose charity organisation the money will be donated to.** [UC5](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#make-default-account) [Issue#11](https://github.com/kenigbolo/Chafity/issues/11)
 
-### **11. User has to be able to send other users requests to schedule call.** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers)
+### **11. User has to be able to send other users requests to schedule call.** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers-who-accepts)[UC7](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers-who-rejects)
+### **12. Influencer has to be able to respond to call requests with proposed call time.** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers-who-accepts)[UC7](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers-who-rejects)
 
-### **12. Influencer has to be able to respond to call requests with proposed call time.** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers)
-
-### **13. Influencer has to be able to accept or reject scheduled call time.** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers)
-
+### **13. Influencer has to be able to accept or reject scheduled call time.** [UC1](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers-who-accepts)[UC7](https://github.com/kenigbolo/Chafity/wiki/Use-Cases#call-influencers-who-rejects)
 
 
