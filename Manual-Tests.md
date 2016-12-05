@@ -64,4 +64,4 @@ appointment_date = "2016-10-23 16:00:00"
 
 ### Cucumber
 
-We also used Ruby-s own Cucumber as a neat way of testing stuff. It works with scenarios. The features and code are on our [features](https://github.com/kenigbolo/Chafity/tree/master/features) folder. Just go there and with the `cucumber` command it is possible to run different tests. For more info please refer to the Cucumber [wiki](https://github.com/cucumber/cucumber/wiki/Running-Features)
+We also used Ruby-s own Cucumber as a neat way of doing acceptance testing. It works with scenarios, which makes it easier for business and IT do understand hence making it also easy to test specifications. The features and code are on our [features](https://github.com/kenigbolo/Chafity/tree/master/features) folder. Just go there and with the `cucumber` command it is possible to run different tests. For more info please refer to the Cucumber [wiki](https://github.com/cucumber/cucumber/wiki/Running-Features)
