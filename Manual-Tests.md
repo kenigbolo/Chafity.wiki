@@ -44,18 +44,18 @@
 ![11](http://i.imgur.com/JBzZbFC.png)
 10. Click on "Replay“ button below the message, enter the response message and click "Send“.
 ![12](http://i.imgur.com/SjeWOrc.png)
-12. On the account the message was originally sent from, Open dashboard, "Sent Messages“ tab and click on the "Responses“ button. The response written in step 10 should be now visible.
+12. On the first account, open dashboard, "Sent Messages“ tab and click on the "Responses“ button. The response written in step 10 should be now visible.
 ![13](http://i.imgur.com/G8OfxwJ.png)
-13. Now go back to receiving account and Under the message click "Schedule“, choose date and time then press "Schedule“.
+13. Now go back to the second account and Under the message click "Schedule“, choose date and time then press "Schedule“.
 ![14](http://i.imgur.com/dh82lOk.png)
 14. Now check the responses on first account Scheduled time should be shown there.
 ![15](http://i.imgur.com/XO7SnRS.png)
-15. On the receiving account click on "Decline“ under the message.
+15. On the second account click on "Decline“ under the message.
 When you check the first account again you should see that the receiver has rejected the call request.
 ![16](http://i.imgur.com/r8IZI0w.png)
-16. Now on the receiving account click "Accept“ and check the first account again You should see that this this time the call request was accepted.
+16. Now on the second account click "Accept“ and check the first account again. You should see that this this time the call request was accepted.
 ![17](http://i.imgur.com/W0kKK6Z.png)
 
 ###Suggesting charity
-In dashboard select "Suggest Charity“ tab, type charity name into search field and click "Send“. Message similar to Picture below should now be displayed.
+In dashboard select "Suggest Charity“ tab, type charity name into search field and click "Send“. Message similar to picture below should now be displayed.
 ![18](http://i.imgur.com/vbsS2dr.png)
